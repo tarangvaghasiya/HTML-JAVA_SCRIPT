@@ -33,10 +33,23 @@ function func(){
         bool = false
     }
     else{
-        d.style.backgroundColor = "red";
+        d.style.backgroundColor = "red"; 
         bool = true
     }
 }
 bb[0].addEventListener("click" , function(){
-    bb[0].style.backgroundColor = "red"
+    // let rn1 = Math.floor(Math.random()*256);
+    // let rn2 = Math.floor(Math.random()*256);
+    // let rn3 = Math.floor(Math.random()*256);
+    // bb[0].style.backgroundColor = `rgb(${rn1},${rn2},${rn3})`
 })
+let inp = document.getElementById("inp")
+inp.addEventListener("keydown" , key)
+function key(e){
+    if(e.key == "i"){
+    let rn1 = Math.floor(Math.random()*256);
+    let rn2 = Math.floor(Math.random()*256);
+    let rn3 = Math.floor(Math.random()*256);
+    document.body.style.backgroundColor = `rgb(${rn1},${rn2},${rn3})`
+    }
+}

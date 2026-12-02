@@ -1,0 +1,26 @@
+
+let form = document.getElementById("frm");
+let name1 = document.getElementById("name");
+let title = document.getElementById("tit");
+let gmail = document.getElementById("gmai");
+
+let box = document.getElementById("cont");
+
+form.addEventListener("submit", sub);
+
+function sub(e) {
+    e.preventDefault();
+
+    let a = title.value;
+    let b = name1.value;
+    let c = gmail.value;
+
+    box.innerHTML = `
+        <div class="card">
+            <img src="data:image/png;base64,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">
+            <h1>${a}</h1>
+            <p>Name: ${b}</p>
+            <p>Gmail: ${c}</p>
+        </div>
+    `;
+}
